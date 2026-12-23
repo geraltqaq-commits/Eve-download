@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png?v=rounded" width="128" height="128" alt="Eve">
+  <img src="icon.png" width="128" height="128" alt="Eve">
 </p>
 
 # Eve
